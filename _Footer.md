@@ -1,4 +1,4 @@
-![AutomataTranslator](https://raw.githubusercontent.com/allexlima/AutomataTranslator/master/models/icon/favicon.ico)
+![AutomataTranslator](https://raw.githubusercontent.com/allexlima/AutomataTranslator/master/models/icon/icon-64.png)
 ## AutomataTranslator
 
 Trabalho desenvolvido para compor a nota parcial da 1ª ARE da disciplina de _Computação Teórica/Compiladores_, ministrada pelo _Profº M.Sc. Camilo Souza_.
