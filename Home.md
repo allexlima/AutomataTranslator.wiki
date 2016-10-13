@@ -13,4 +13,8 @@ Os autômatos são representados no modelo JSON, o usuário poderá entrar com u
 
 ![Imagem da Tela Inicial](https://github.com/allexlima/AutomataTranslator/blob/master/screenshots/at_tela_inicial.png)
 
+O usuário também pode importar um arquivo em JSON ou JFLAP já pronto, basta selecionar o formato na barra de menu que fica no topo da tela inicial. Informações sobre o projeto e a documentação se encontram no menu na opção 'Ajuda'. Na imagem a seguir temos o resultado de uma demonstração utilizando um dos exemplos padrões do aplicativo, no formato JFLAP.
+
+
+![Conversão de AFN no formato JFLAP](https://github.com/allexlima/AutomataTranslator/blob/master/screenshots/at_conversao_jflap.png)
 
