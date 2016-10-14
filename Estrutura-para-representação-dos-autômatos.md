@@ -4,7 +4,7 @@ Os autômatos são representados no modelo JSON, o usuário poderá entrar com u
 
 ![Imagem da Tela Inicial](https://github.com/allexlima/AutomataTranslator/blob/master/screenshots/at_tela_inicial.png)
 
-Ao abrir a opção *Arquivo*, localizada na barra de menu superior, o usuário visualiza o elemento *Abrir*, com essa opção é possível importar um arquivo padrão da aplicação (JSON) que contenha um autômato representado como nesse modelo:
+Ao abrir a opção *Arquivo*, localizada na barra de menu superior, o usuário visualiza o elemento *Abrir*. Essa opção permite importar um arquivo padrão da aplicação (JSON) que contenha um autômato representado como nesse modelo:
 
 ```
 {
