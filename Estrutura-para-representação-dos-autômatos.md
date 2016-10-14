@@ -1,4 +1,4 @@
-##Estrutura de Representação dos Autômatos
+##Representação dos Autômatos
 
 Os autômatos são representados no modelo JSON, o usuário poderá entrar com um autômato em JSON ou ainda com um arquivo JFLAP(.jff), que será traduzido para JSON. Na interface gráfica da aplicação, existem duas caixas de texto, uma destinada para a entrada do autômato finito não determinístico, e outra para o resultado da conversão, que será um autômato finito determinístico.
 
