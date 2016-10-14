@@ -4,7 +4,64 @@ Os autômatos são representados no modelo JSON, o usuário poderá entrar com u
 
 ![Imagem da Tela Inicial](https://github.com/allexlima/AutomataTranslator/blob/master/screenshots/at_tela_inicial.png)
 
-O usuário também pode importar um arquivo em JSON ou JFLAP já pronto, basta selecionar o formato na barra de menu que fica no topo da tela inicial. Informações sobre o projeto e a documentação se encontram no menu na opção 'Ajuda'. Na imagem a seguir temos o resultado de uma demonstração utilizando um dos exemplos padrões do aplicativo, no formato JFLAP.
+Ao abrir a opção *Arquivo*, localizada na barra de menu superior, o usuário visualiza o elemento *Abrir*, com essa opção é possível importar um arquivo padrão da aplicação (JSON) que contenha um autômato representado como nesse modelo:
 
-
-![Conversão de AFN no formato JFLAP](https://github.com/allexlima/AutomataTranslator/blob/master/screenshots/at_conversao_jflap.png)
+```
+{
+	"$schema": "http://json-schema.org/draft-04/schema#",
+	"additionalProperties": false,
+	"title": "AutomataTranslator Struct - JFLAP template based by Allex Lima <https://github.com/allexlima>",
+	"description": "Nondeterministic and Deterministic finite automata representation",
+	"type": "object",
+	"properties": {
+		"structure": {
+			"type": "object",
+			"properties": {
+				"type": {
+					"enum": ["AFN", "AFD", "fa"]
+				},
+				"automaton": {
+					"type": "object",
+					"properties": {
+						"state": {
+							"type": "array",
+							"items": {
+								"type": "object",
+								"properties": {
+									"@id": { "type": "integer"},
+									"@name": {"type": "string"},
+									"label": {"type": "string"},
+									"x": {"type": "integer"},
+									"y": {"type": "integer"},
+									"initial": {"type": ["boolean", "null"]},
+									"final": {"type": ["boolean", "null"]}
+								},
+								"required": ["@id", "@name"]
+							},
+							"minItems": 1
+						},
+						"transition": {
+							"type": "array",
+							"items": {
+								"type": "object",
+								"properties": {
+									"from": {"type": "integer"},
+									"read": {"type": ["string", "integer", "null"]},
+									"to": {"type": "integer"}
+								},
+								"required": ["from", "read", "to"]
+							},
+							"minItems": 1
+						}
+					},
+					"required": ["state", "transition"]
+				}
+			},
+			"required": ["type", "automaton"]
+		}
+	},
+	"required": [
+		"structure"
+	]
+}
+```
