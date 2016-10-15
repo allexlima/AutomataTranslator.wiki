@@ -16,4 +16,3 @@ AutomataTranslator é um conversor de Autômatos, capaz de traduzir **A**utômat
 3. [Exemplo de funcionamento](https://github.com/allexlima/AutomataTranslator/wiki/3.-Get-Started:-Escrevendo-e-convertendo-um-AFN-para-AFD-(Hello-World))
 4. [Integração com o JFLAP](https://github.com/allexlima/AutomataTranslator/wiki/4.-Importando-e-exportando-arquivos-no-formato-JFLAP)
 
-~ desenvolvido por [Allex Lima](http://allexlima.com) & [Daniel Bispo](https://github.com/danielbispov/) com ❤️ em [Python 2.7.x](https://www.python.org/) utilizando [PyQt4](https://www.riverbankcomputing.com/software/pyqt/download) e [JsonSchema](http://json-schema.org/)! 
